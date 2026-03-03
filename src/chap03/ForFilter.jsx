@@ -1,10 +1,14 @@
-import { Fragment } from 'react';
+import { Fragment } from "react";
 
 export default function ForFilter({ src }) {
-  const lowPrice = src.filter(book => book.price < 3500);
+  // filter関数はtrueかfalseかを返し、trueだけを配列に詰め込む
+  const lowPrice = src.filter((book) => book.price < 3500);
+  // const lowPrice = src.filter(function (book) {
+  //   return book.price < 3500;
+  // });
   return (
     <dl>
-      {lowPrice.map(elem => (
+      {lowPrice.map((elem) => (
         <Fragment key={elem.isbn}>
           <dt>
             <a href={`https://wings.msn.to/books/${elem.isbn}/${elem.isbn}.jpg`}>

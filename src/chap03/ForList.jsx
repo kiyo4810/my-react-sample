@@ -1,4 +1,4 @@
-import { Fragment } from 'react';
+import { Fragment } from "react";
 
 export default function ForList({ src }) {
   return (
@@ -14,7 +14,7 @@ export default function ForList({ src }) {
         </>
       ))} */}
 
-      {/* {src.map(b => (
+      {/* {src.map((b) => (
         <>
           <dt>
             <a href={`https://wings.msn.to/books/${b.isbn}/${b.isbn}.jpg`}>
@@ -25,7 +25,7 @@ export default function ForList({ src }) {
         </>
       ))} */}
 
-      {src.map(elem => (
+      {src.map((elem) => (
         <Fragment key={elem.isbn}>
           <dt>
             <a href={`https://wings.msn.to/books/${elem.isbn}/${elem.isbn}.jpg`}>

@@ -286,7 +286,7 @@ const root = createRoot(document.getElementById("root"));
 
 // root.render(<p style={props}>WINGSプロジェクト</p>);
 
-root.render(<p className="hoge">WINGSプロジェクト</p>);
+// root.render(<p className="hoge">WINGSプロジェクト</p>);
 
 // const title = 'これからはじめるVue.js 3実践入門';
 
@@ -322,31 +322,38 @@ root.render(<p className="hoge">WINGSプロジェクト</p>);
 
 // #region ■■chap03■■
 // root.render(<MyHello myName="鈴木" />);
-root.render(<MyHello bakaCat="パン" />);
+// root.render(
+//   <>
+//     <div>
+//       <MyHello bakaCat="ごま" />
+//     </div>
+//     <div>
+//       <MyHello bakaCat="ぱん" />
+//     </div>
+//   </>,
+// );
 
 // root.render(
 //   <EventBasic type="time" />
 // );
 
 // root.render(
-//   <StateBasic init={0} />
+//   <>
+//     {/* 1つ目：初期値100、1ずつ増える（減らしたいなら step={-1}） */}
+//     <StateBasic init={100} step={1} />
+
+//     {/* 2つ目：初期値10000、10ずつ減らす */}
+//     <StateBasic init={10000} step={-1000} />
+//   </>,
 // );
 
-// root.render(
-//   <ForList src={books} />
-// );
+// root.render(<ForList src={books} />);
 
-// root.render(
-//   <ForNest src={books} />
-// );
+// root.render(<ForNest src={books} />);
 
-// root.render(
-//   <ForFilter src={books} />
-// );
+// root.render(<ForFilter src={books} />);
 
-// root.render(
-//   <ForSort src={books} />
-// );
+root.render(<ForSort src={books} />);
 
 // root.render(
 //   <SelectComp />

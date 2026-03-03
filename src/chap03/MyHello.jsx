@@ -10,7 +10,7 @@
 //   return <div>おやすみ、{props.catName}ちゃん</div>;
 // }
 export default function MyHello({ bakaCat }) {
-  return <div>おやすみ、{bakaCat}ちゃん</div>;
+  return <div>こんにちは、猫兄弟の{bakaCat}です</div>;
 }
 
 // export default function MyHello({ myName }) {
